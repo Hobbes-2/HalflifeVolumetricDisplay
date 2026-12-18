@@ -508,7 +508,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "Gerbers-Drill/",
       "specctra_dsn": "",
       "vrml": ""
     },
