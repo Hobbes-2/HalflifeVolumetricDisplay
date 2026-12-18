@@ -55,9 +55,9 @@ CAD
 
 
 
-Firmware
+## Firmware
 
-In order to upload the firmware to this board, you have to plug it in with a USB C cord capable of data transfer, and then follow steps as provided on the Orpheus Pico docs (https://github.com/hackclub/picosdk-helloworld) in run files. This consists of setting up Docker on the Pico, then running a C file (in this case) with it.
+In order to upload the firmware to this board, you have to plug it in with a USB C cord capable of data transfer, and then follow steps as provided on the Orpheus Pico docs (https://github.com/hackclub/picosdk-helloworld) to run files. This consists of setting up Docker on the Pico, then running a .py file (in this case - its a C file on the guide) with it. Upload main.py and run it, and it should work. (Simple for now)
 
 
 
