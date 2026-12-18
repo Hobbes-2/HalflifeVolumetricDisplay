@@ -3,6 +3,8 @@ Halflife Linear Volumetric Display
 This project is for week 4 of Hackclub Half-life; displays. It is a 8x8 matrix attached to a motor that moves it up and down, running off of an Orpheus Pico. I orginally wanted to make this a spinning display, but then I would have had to use slip rings, which I didnt have time to implement (when do i ever).
 Im taking some inspiration from this video (https://www.youtube.com/watch?v=KgT20tHpk1g), but adjusting the model a bit. This is a project Id actually really like to iterate and improve upon once i build it once. The hardest part of this project was honestly the CAD, as the dimensions and mechanical works of it had to be somewhat precise.
 
+I didnt really make this for any reason except thinking it was cool, and seeing some youtube videos on it and other kinds of 3D displays. I used Onshape for CAD design, KiCad for the PCB, and a lot of googling to find out what I actually was doing. 
+
 Without further adeu, my (definently well made) parts.
 
 
@@ -51,6 +53,11 @@ CAD
 
 
 
+
+
+Firmware
+
+In order to upload the firmware to this board, you have to plug it in with a USB C cord capable of data transfer, and then follow steps as provided on the Orpheus Pico docs (https://github.com/hackclub/picosdk-helloworld) in run files. This consists of setting up Docker on the Pico, then running a C file (in this case) with it.
 
 
 
