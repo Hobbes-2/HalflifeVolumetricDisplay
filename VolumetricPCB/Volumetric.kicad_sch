@@ -22346,7 +22346,7 @@
 				)
 			)
 		)
-		(property "Value" "220k"
+		(property "Value" "220"
 			(at 113.03 52.07 90)
 			(show_name no)
 			(do_not_autoplace no)
