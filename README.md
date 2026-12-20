@@ -75,7 +75,7 @@ This project consists of multiple 3d printed or fabricated parts. To start, take
 | 2 | RF5000 Motor | 1 | $11.55 | [DigiKey](https://www.digikey.com/en/products/detail/mabuchi-motor/RF500TB-12560/29784571) |
 | 3 | IRLZ44NPBF Transistor | 1 | $1.80 | [DigiKey](https://www.digikey.com/en/products/detail/infineon-technologies/IRLZ44NPBF/811808) |
 | 4 | 1N4007 Diode | 1 | $0.14 | [DigiKey](https://www.digikey.com/en/products/detail/diotec-semiconductor/1N4007/18833652) |
-| 5 | 220kΩ Resistor | 1 | $0.10 | [DigiKey](https://www.digikey.com/en/products/detail/stackpole-electronics-inc/CF18JT220K/1741641) |
+| 5 | 220Ω Resistor | 1 | $0.10 | [DigiKey](https://www.digikey.com/en/products/detail/stackpole-electronics-inc/CF18JT220R/1741639) |
 | 6 | 10kΩ Resistor | 1 | $0.10 | [DigiKey](https://www.digikey.com/en/products/detail/stackpole-electronics-inc/CF18JT10K0/1741566) |
 | 7 | 330Ω Resistor | 1 | $0.10 | [DigiKey](https://www.digikey.com/en/products/detail/stackpole-electronics-inc/CF14JT330R/1741399) |
 | 8 | 74AHCT125 Logic IC | 1 | $0.95 | [DigiKey](https://www.digikey.com/en/products/detail/texas-instruments/SN74AHCT125N/375798) |
