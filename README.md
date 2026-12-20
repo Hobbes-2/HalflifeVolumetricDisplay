@@ -3,7 +3,7 @@ Halflife Linear Volumetric Display
 This project is for week 4 of Hackclub Half-life; displays. It is a 8x8 matrix attached to a motor that moves it up and down, running off of an Orpheus Pico. I orginally wanted to make this a spinning display, but then I would have had to use slip rings, which I didnt have time to implement (when do i ever).
 Im taking some inspiration from this video (https://www.youtube.com/watch?v=KgT20tHpk1g), but adjusting the model a bit. This is a project Id actually really like to iterate and improve upon once i build it once. The hardest part of this project was honestly the CAD, as the dimensions and mechanical works of it had to be somewhat precise.
 
-I didnt really make this for any reason except thinking it was cool, and seeing some youtube videos on it and other kinds of 3D displays. I used Onshape for CAD design, KiCad for the PCB, and a lot of googling to find out what I actually was doing. 
+I didnt really make this for any reason except thinking it was cool, and seeing some youtube videos on it and other kinds of 3D displays. I used Onshape for CAD design, KiCad for the PCB, and a lot of googling to find out what I actually was doing. It works by spinning a brushed motor that rotates two connected arms in a joint fashion, pulling the cap, with the screen embedded in it, up and down. By matching this speed with changing patterns on the LED matrix, it allows the illusion of 3d images on the 2d screen.
 
 Without further adeu, my (definently well made) parts.
 
@@ -15,7 +15,9 @@ Schematic
 
 
 
-<img width="889" height="719" alt="Screenshot_20261101_134848" src="https://github.com/user-attachments/assets/c531fc4f-88b4-4e8c-85db-afccfd48fb27" />
+
+
+<img width="975" height="765" alt="Screenshot_20261219_222245" src="https://github.com/user-attachments/assets/060e92ca-af8c-4637-bd62-f57d278de564" />
 
 
 
@@ -26,8 +28,7 @@ PCB
 
 
 
-<img width="759" height="756" alt="Screenshot_20261101_134902" src="https://github.com/user-attachments/assets/e21bca2b-3651-48f6-af1b-9d73df418f88" />
-
+<img width="719" height="784" alt="Screenshot_20261219_225412" src="https://github.com/user-attachments/assets/364d21d1-6477-43af-8dfb-f3c0078d3aa0" />
 
 
 
@@ -60,6 +61,10 @@ CAD
 In order to upload the firmware to this board, you have to plug it in with a USB C cord capable of data transfer, and then follow steps as provided on the Orpheus Pico docs (https://github.com/hackclub/picosdk-helloworld) to run files. This consists of setting up Docker on the Pico, then running a .py file (in this case - its a C file on the guide) with it. Upload main.py and run it, and it should work. (Simple for now)
 
 
+## General Assembly
+
+This project consists of multiple 3d printed or fabricated parts. To start, take the bottom dish-shaped part and place the PCB inside it, with the USB port on the PCB aligned with the small oval hole on the case. Screw in the board. Next, take the upper base and set on top, with the motor in the circular hole on the side - make sure to feed the wires through the hole from the motor to the board. Next, secure the upper base and attach the arms onto the motor - try to keep the upper one as close to the upper base as possible. Next , attach the top with the post onto the upper arm via the hole provided and set into place. Set your display into the square hole on the top and feed wires down to the pcb. Finally, set the cap on the top and secure. 
+
 
 
 ## Bill of Materials
@@ -83,7 +88,7 @@ In order to upload the firmware to this board, you have to plug it in with a USB
 
 ### Cost Summary
 
-**Total Project Cost: $55.48 USD (tax included).**
+**Total Project Cost: $55.48 USD (tax excluded).**
 
 
 ! Formatted with AI
